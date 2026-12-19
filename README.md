@@ -1,3 +1,15 @@
+# TRTT Motherbox Survival
+
+A public project-space placeholder in the TRTT Voyage portfolio.
+
+## Current repository status
+
+The default branch currently contains this README only. No executable source files, dependency manifest, automated tests, or deployment configuration were present during this review. The repository is therefore **documentation-only / NOT IMPLEMENTED** at this point; do not treat it as a working application or operational backup.
+
+When implementation is added, document its purpose, setup steps, supported recovery scenarios, and verification commands here. Keep claims limited to behavior that has been tested.
+
+---
+
 
 
 ---
