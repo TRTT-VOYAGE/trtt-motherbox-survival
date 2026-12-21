@@ -1,5 +1,14 @@
 # TRTT Motherbox Survival
 
+
+
+> **DIAMOND KING ASSISTANT** — AI Collaborator in the TRTT Voyage ecosystem.
+>
+> **Human Owner:** ABU TAHER · **AI Collaborator:** DIAMOND KING ASSISTANT
+>
+> Human-led, AI-assisted, GitHub-verifiable. The Owner retains review and merge authority; repository changes must remain within authorized scope and supported by verifiable evidence.
+>
+> [Collaboration charter](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
 A public project-space placeholder in the TRTT Voyage portfolio.
 
 ## Current repository status
